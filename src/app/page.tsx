@@ -1,41 +1,42 @@
 const SITE = "https://rishabhtyagi.vercel.app";
 
-function Arrow() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="size-4" aria-hidden="true">
-      <path d="M5 12h14M13 6l6 6-6 6" />
-    </svg>
-  );
-}
+const SKILLS = ["Technical SEO", "Website Operations", "CI/CD", "CRM Integrations"];
 
 export default function Home() {
   return (
-      <main className="sheen relative flex min-h-dvh flex-col justify-end overflow-hidden pt-36 pb-14 sm:pb-20">
-        <div className="grid-lines absolute inset-0" aria-hidden="true" />
-        <div className="glow absolute top-[-12rem] right-[-8rem] size-[44rem] opacity-60" aria-hidden="true" />
-        <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
-          <p className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-white/85 sm:text-base">
-            <span className="size-2 rounded-full bg-brand" aria-hidden="true" />
-            🚀 Deployed via Dokploy · Open to technical operations roles · Noida, Uttar Pradesh
-          </p>
-          <h1 className="mt-8 max-w-[15ch] text-display font-semibold tracking-tighter text-balance">
-            I keep websites <em className="font-serif font-normal italic text-gradient pr-[0.06em]">fast, findable</em> and wired into the business.
-          </h1>
-          <div className="mt-10 flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
-            <p className="max-w-xl text-lg leading-relaxed text-mute sm:text-xl">
-              I started in SEO and moved into the systems underneath it: hosting, deployments, integrations and the lead pipelines that turn traffic into real conversations.
-            </p>
-            <a
-              href={`${SITE}/projects`}
-              className="group inline-flex w-fit items-center gap-3 rounded-full bg-brand py-2 pl-6 pr-2 text-lg font-semibold text-ink transition-colors hover:bg-brand-400"
-            >
-              See my work
-              <span className="grid size-10 place-items-center rounded-full bg-ink text-brand transition-transform duration-300 group-hover:-rotate-45">
-                <Arrow />
-              </span>
-            </a>
-          </div>
+    <main className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <p className="text-sm font-semibold uppercase tracking-[0.25em] text-forest">
+        🚀 Deployed via Dokploy · Noida, Uttar Pradesh
+      </p>
+
+      <h1 className="mt-8 font-serif text-6xl leading-[0.95] sm:text-8xl lg:text-9xl">
+        I keep websites <span className="italic text-forest">fast, findable</span> and wired into the business.
+      </h1>
+
+      <div className="mt-14 grid gap-10 border-t-2 border-ink pt-10 md:grid-cols-[1.5fr_1fr]">
+        <p className="text-xl leading-relaxed sm:text-2xl">
+          I started in SEO and moved into the systems underneath it: hosting, deployments, integrations and the lead
+          pipelines that turn traffic into real conversations.
+        </p>
+        <div className="flex flex-col items-start gap-4">
+          <a
+            href={`${SITE}/projects`}
+            className="bg-forest px-8 py-4 text-lg font-semibold text-cream transition-colors hover:bg-ink"
+          >
+            See my work →
+          </a>
+          <span className="text-sm uppercase tracking-[0.2em] text-ink/60">Open to technical operations roles</span>
         </div>
-      </main>
+      </div>
+
+      <ul className="mt-16 grid grid-cols-2 gap-[2px] border-2 border-ink bg-ink sm:grid-cols-4">
+        {SKILLS.map((s, i) => (
+          <li key={s} className="bg-cream p-6 font-serif text-2xl italic">
+            <span className="block font-sans text-xs font-semibold not-italic tracking-[0.2em] text-forest">0{i + 1}</span>
+            {s}
+          </li>
+        ))}
+      </ul>
+    </main>
   );
 }
