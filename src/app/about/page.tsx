@@ -8,7 +8,7 @@ export default function About() {
       <div className="grid-lines absolute inset-0" aria-hidden="true" />
       <div className="relative mx-auto w-full max-w-3xl px-5 sm:px-8">
         <p className="mb-6 inline-block rounded-full bg-brand px-4 py-1.5 text-sm font-semibold text-ink">
-          ✅ Autodeploy test — v2
+          🔍 Preview deployment — this is NOT live yet
         </p>
         <h1 className="text-5xl font-semibold tracking-tighter sm:text-7xl">
           About <em className="font-serif font-normal italic text-gradient">me</em>
