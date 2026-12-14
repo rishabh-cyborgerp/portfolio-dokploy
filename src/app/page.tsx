@@ -10,19 +10,6 @@ function Arrow() {
 
 export default function Home() {
   return (
-    <>
-      <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-5">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between rounded-full border border-white/10 bg-ink/70 py-2 pl-3 pr-2 backdrop-blur-xl sm:pl-4">
-          <a className="flex items-center gap-3 font-semibold" href="/">
-            <span className="grid size-10 place-items-center rounded-full bg-brand text-sm font-bold text-ink">RT</span>
-            <span className="text-lg tracking-tight">Rishabh Tyagi</span>
-          </a>
-          <a className="rounded-full bg-brand px-5 py-2.5 font-semibold text-ink transition-colors hover:bg-brand-400" href={`${SITE}/contact`}>
-            Let&apos;s talk
-          </a>
-        </nav>
-      </header>
-
       <main className="sheen relative flex min-h-dvh flex-col justify-end overflow-hidden pt-36 pb-14 sm:pb-20">
         <div className="grid-lines absolute inset-0" aria-hidden="true" />
         <div className="glow absolute top-[-12rem] right-[-8rem] size-[44rem] opacity-60" aria-hidden="true" />
@@ -50,6 +37,5 @@ export default function Home() {
           </div>
         </div>
       </main>
-    </>
   );
 }
