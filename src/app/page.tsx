@@ -16,7 +16,7 @@ export default function Home() {
         <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
           <p className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-white/85 sm:text-base">
             <span className="size-2 rounded-full bg-brand" aria-hidden="true" />
-            Open to technical operations roles · Noida, Uttar Pradesh
+            🚀 Deployed via Dokploy · Open to technical operations roles · Noida, Uttar Pradesh
           </p>
           <h1 className="mt-8 max-w-[15ch] text-display font-semibold tracking-tighter text-balance">
             I keep websites <em className="font-serif font-normal italic text-gradient pr-[0.06em]">fast, findable</em> and wired into the business.
