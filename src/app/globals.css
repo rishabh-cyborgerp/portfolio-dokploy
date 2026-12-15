@@ -12,7 +12,7 @@
   --color-brand-400: color-mix(in oklab, var(--brand) 82%, white);
   --color-ink: var(--ink);
   --color-cream: #f4efe6;
-  --color-forest: #1f4d3a;
+  --color-forest: #1d4ed8;
   --color-mute: color-mix(in oklab, white 62%, var(--ink));
   --text-display: clamp(3rem, 8.4vw, 8.75rem);
   --text-display--line-height: 0.95;

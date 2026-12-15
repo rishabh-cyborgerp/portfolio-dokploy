@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
       <p className="text-sm font-semibold uppercase tracking-[0.25em] text-forest">
-        🚀 Deployed via Dokploy · Noida, Uttar Pradesh
+        🔵 Preview #2 · Blue accent test · Noida, Uttar Pradesh
       </p>
 
       <h1 className="mt-8 font-serif text-6xl leading-[0.95] sm:text-8xl lg:text-9xl">
