@@ -2,6 +2,12 @@ const SITE = "https://rishabhtyagi.vercel.app";
 
 const SKILLS = ["Technical SEO", "Website Operations", "CI/CD", "CRM Integrations"];
 
+const JOBS = [
+  ["Cyborg ERP", "Website & Technical Operations", "Jun 2026 — Present"],
+  ["6Wresearch", "SEO Executive", "Jul 2025 — Jun 2026"],
+  ["RS Foils", "Product Marketing Intern", "Jan 2025 — Jun 2025"],
+];
+
 export default function Home() {
   return (
     <main className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
@@ -37,6 +43,22 @@ export default function Home() {
           </li>
         ))}
       </ul>
+
+      {/* New section: work history */}
+      <section className="mt-24">
+        <h2 className="font-serif text-5xl sm:text-6xl">
+          Path <span className="italic text-forest">so far</span>
+        </h2>
+        <ol className="mt-10 border-t-2 border-ink">
+          {JOBS.map(([company, role, dates]) => (
+            <li key={company} className="grid gap-2 border-b border-ink/20 py-6 sm:grid-cols-[1fr_1.3fr_auto] sm:items-baseline sm:gap-10">
+              <h3 className="font-serif text-3xl">{company}</h3>
+              <p className="text-lg text-ink/70">{role}</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-forest">{dates}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
     </main>
   );
 }
